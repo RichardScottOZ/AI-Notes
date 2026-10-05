@@ -180,12 +180,15 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
 - https://medium.com/@tolgaeren/running-pi-with-local-llms-c596aa14b062
     - C:\Users\rscott>C:\Users\rscott\llama\llama-b9673-bin-win-cuda-12.4-x64\llama-server -m "C:\Users\rscott.cache\huggingface\hub\models--unsloth--Qwen3.6-35B-A3B-GGUF\snapshots\a483e9e6cbd595906af30beda3187c2663a1118c\Qwen3.6-35B-A3B-UD-Q4_K_M.gguf" --host 127.0.0.1 --port 8080 -c 131072 -ngl 999 -fa on --jinja --no-mmap --n-cpu-moe 30
 
-### Qwen 3.6
+### Qwen 3.8
 - "D:\llama\llama-b10588-bin-win-cuda-12.4-x64\llama-server.exe" --help 2>&1 | findstr /i "spec mtp cache-type"
 - D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf
 - "D:\llama\llama-b10588-bin-win-cuda-12.4-x64\llama-server.exe" -m "D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf" --alias qwen38-27b --host 127.0.0.1 --port 8080 -c 32768 -ngl 999 -fa on --jinja --cache-type-k q8_0 --cache-type-v q8_0
 - netstat -ano | findstr :8080
 taskkill /PID <PID> /F /T
+
+# mtp on 24GB
+- llama-server.exe -lv 4 -m "D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf" --alias qwen38-27b --host 127.0.0.1 --port 8080 -c 32768 -np 1 -ngl 999 -fa on --jinja --cache-type-k q8_0 --cache-type-v q8_0 --spec-type draft-mtp --spec-draft-n-max 4
 
 
 ### Orchestrators
