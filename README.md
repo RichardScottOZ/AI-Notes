@@ -187,8 +187,11 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
 - netstat -ano | findstr :8080
 taskkill /PID <PID> /F /T
 
-# mtp on 24GB
+#### mtp on 24GB
 - llama-server.exe -lv 4 -m "D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf" --alias qwen38-27b --host 127.0.0.1 --port 8080 -c 32768 -np 1 -ngl 999 -fa on --jinja --cache-type-k q8_0 --cache-type-v q8_0 --spec-type draft-mtp --spec-draft-n-max 4
+
+- reasoning check
+curl http://127.0.0.1:8080/v1/chat/completions -H "Content-Type: application/json" -d "{\"model\":\"qwen38-27b\",\"messages\":[{\"role\":\"user\",\"content\":\"Calculate 37 times 48. Answer with only the result.\"}],\"max_tokens\":100,\"chat_template_kwargs\":{\"enable_thinking\":false}}"
 
 
 ### Orchestrators
