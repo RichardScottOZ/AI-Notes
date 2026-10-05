@@ -147,6 +147,31 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
 - https://github.com/tmustier/pi-extensions/tree/main/pi-ralph-wiggum
   - seems to accumulate context in chat session not clear per iteration
 - https://github.com/rahulmutt/pi-ralph - is a simple looper apparently
+- C:\Users\rscott\.pi\agent
+- 
+```json
+{
+  "id": "qwen38-27b",
+  "name": "Qwen 3.8 27B via llama-server",
+  "contextWindow": 32768,
+  "maxTokens": 8192,
+  "input": [
+    "text"
+  ],
+  "reasoning": false
+}
+
+{
+  "defaultProvider": "llama-server",
+  "defaultModel": "qwen38-27b",
+  "lastChangelogVersion": "0.79.1",
+  "packages": [
+    "npm:@ollama/pi-web-search",
+    "npm:pi-llama-cpp"
+  ]
+}
+
+`
 
 ### Qwen 3.6
 - the 4B KM_M quants seem useable locally
@@ -154,6 +179,13 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
 - https://insiderllm.com/guides/best-way-run-qwen-3-6-35b-moe-locally/
 - https://medium.com/@tolgaeren/running-pi-with-local-llms-c596aa14b062
     - C:\Users\rscott>C:\Users\rscott\llama\llama-b9673-bin-win-cuda-12.4-x64\llama-server -m "C:\Users\rscott.cache\huggingface\hub\models--unsloth--Qwen3.6-35B-A3B-GGUF\snapshots\a483e9e6cbd595906af30beda3187c2663a1118c\Qwen3.6-35B-A3B-UD-Q4_K_M.gguf" --host 127.0.0.1 --port 8080 -c 131072 -ngl 999 -fa on --jinja --no-mmap --n-cpu-moe 30
+
+### Qwen 3.6
+- "D:\llama\llama-b10588-bin-win-cuda-12.4-x64\llama-server.exe" --help 2>&1 | findstr /i "spec mtp cache-type"
+- D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf
+- "D:\llama\llama-b10588-bin-win-cuda-12.4-x64\llama-server.exe" -m "D:\llama\models\Qwen3.8-27B-UD-Q4_K_S.gguf" --alias qwen38-27b --host 127.0.0.1 --port 8080 -c 32768 -ngl 999 -fa on --jinja --cache-type-k q8_0 --cache-type-v q8_0
+- netstat -ano | findstr :8080
+taskkill /PID <PID> /F /T
 
 
 ### Orchestrators
