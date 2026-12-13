@@ -193,6 +193,10 @@ taskkill /PID <PID> /F /T
 - reasoning check
 curl http://127.0.0.1:8080/v1/chat/completions -H "Content-Type: application/json" -d "{\"model\":\"qwen38-27b\",\"messages\":[{\"role\":\"user\",\"content\":\"Calculate 37 times 48. Answer with only the result.\"}],\"max_tokens\":100,\"chat_template_kwargs\":{\"enable_thinking\":false}}"
 
+- qwen4
+  - .\llama-server.exe -m "%LOCALAPPDATA%\Models\Qwen4-35B-A3B\Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf" --alias qwen4-local --jinja --host 127.0.0.1 --port 8080 -c 8192 --parallel 1
+
+
 
 ### Orchestrators
 - Ralph Wiggum - https://github.com/ghuntley/how-to-ralph-wiggum
