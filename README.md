@@ -172,6 +172,9 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
 }
 
 `
+### ohmypi - omp
+- https://github.com/can1357/oh-my-pi
+  - fancier version of pi
 
 ### Qwen 3.6
 - the 4B KM_M quants seem useable locally
