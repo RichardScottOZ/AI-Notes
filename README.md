@@ -112,15 +112,14 @@ That's it — no compilation, no WSL needed. Just extract and run.
 - Claude Code router - https://github.com/musistudio/claude-code-router
 
 
-
 ## Tools - Need Signup
 - Gemini cli [current decent free use level - but slow as a consequence]
   - no longer useful and also deprecated
   - antigravity migration, antigravity interface apparently being a cluster https://www.antigravity.google/docs/gcli-migration
+  - https://github.com/google-antigravity/antigravity-cli
 - Cursor - see Composer 2.5 variant
 - Copilot
 - Copilot cli
-
 
 ## Amazon
 - Amazon Q Developer
