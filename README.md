@@ -231,6 +231,7 @@ curl http://127.0.0.1:8080/v1/chat/completions -H "Content-Type: application/jso
 
 ## Data
 - https://github.com/abhigyanpatwari/GitNexus
+- https://github.com/tt-a1i/archify
 
 ## Science
 - https://openclaws.io/blog/science-cluster-experiment/
