@@ -170,8 +170,7 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
   ]
 }
 
-`
-### ohmypi - omp
+### oh-my-pi - omp
 - https://github.com/can1357/oh-my-pi
   - fancier version of pi
 
