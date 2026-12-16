@@ -169,6 +169,7 @@ rscott@bananasplits:/mnt/c/Users/rscott$ source ~/.bashrc
     "npm:pi-llama-cpp"
   ]
 }
+```
 
 ### oh-my-pi - omp
 - https://github.com/can1357/oh-my-pi
